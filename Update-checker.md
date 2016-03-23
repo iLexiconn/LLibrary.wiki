@@ -11,7 +11,7 @@ The JSON format of the update checker is fairly simple. The JSON file has the fo
 
 A good way to upload the JSON file is through [Pastebin](http://pastebin.com/). Be sure to be logged in before you create a paste, so you can update the JSON file to push out new versions!
 
-## Java
+## Registering
 To activate the update checker, you have to register it. You can do this by calling `UpdateHandler.INSTANCE.registerUpdateChecker()` BEFORE `FMLPostInitializationEvent`.  
 The first argument is the main mod class, the class with the `@Mod` annotation. If you register the update checker with the wrong object, it won't work. The second argument is the link to the JSON file. If you use Pastebin, be sure to link to the raw paste!
 
