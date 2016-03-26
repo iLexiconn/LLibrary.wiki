@@ -27,3 +27,20 @@ Because you don't have your own class that extends ModelBase that you can edit, 
 When creating a TabulaModel, you can optionally pass in an ITabulaModelAnimator object.
 Firstly, you'll want to create a class that implements ITabulaModelAnimator, here is an example:
 ```java
+public class ExampleModelAnimator implements ITabulaModelAnimator<TestEntity> {
+    @Override
+    void setRotationAngles(TabulaModel model, TestEntity entity, float limbSwing, float limbSwingAmount, float ageInTicks, float rotationYaw, float rotationPitch, float scale) {
+        // Animation code goes here
+    }
+}
+```
+Then when creating your TabulaModel object...
+```java
+new TabulaModel(container, new ExampleModelAnimator());
+```
+Now, to animate your model you'll need an instance of each model box, or ModelRenderer. You can access these by calling:
+```java
+AdvancedModelRenderer testBox = model.getCube("Test Box");
+```
+Note that the parameter to getCube() is the name given in Tabula, so it can have spaces and other characters.
+Also note that the AdvancedModelRenderer is a special ModelRenderer made by LLibrary that allows for advanced animations and the TabulaModel is an instance of AdvancedModelBase, which the AdvancedModelRenderer is dependent on. There is currently no wiki page about it, but there will be soon!
