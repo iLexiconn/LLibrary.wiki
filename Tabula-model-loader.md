@@ -1,4 +1,4 @@
-# Tabula Model Loader
+# Tabula model loader
 
 ## What is it?
 The Tabula Model Loader allows you to load Tabula models into your mod, similar to how you would load a texture. Using this, there is no need to export your models to .java files from Tabula.
