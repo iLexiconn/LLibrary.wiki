@@ -1,4 +1,9 @@
 # Snackbar
+## Description
+The Snackbar is a small notification on the bottom of the Minecraft window. The Snackbar is used to give the player feedback or information about something. It does not handle any input and clicks will go through it.
+
+![Snackbar Preview](http://i.imgur.com/udm6qdx.png)
+
 ## Create
 To create a new snackbar instance, all you have to do is call
 ```java
