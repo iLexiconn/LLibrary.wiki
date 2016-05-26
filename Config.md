@@ -1,16 +1,16 @@
 # Config
-LLibrary makes making a config very easy. It does all the loaing and savng for you, the only thing you have t do is some annotation magic!
+LLibrary makes making a config very easy. It does all the loading and saving for you, the only thing you have to do is some annotation magic!
 
 ## Registering
 To register the config, you have to call the following method:
 ```java
 ConfigHandler.INSTANCE.registerConfig()
 ```
-The first argument is the main mod class, the clas with the `@Mod` annotation. If you register the config with the wrong object, it won't work. The second argument is the file to save the config too. If you register the config in the `FMLPreInitializationEvent`, you can use `event.getSuggestedConfigurationFile()` to get the default config file location. the file will be created if it doesn't exist.  
+The first argument is the main mod class, the class with the `@Mod` annotation. If you register the config with the wrong object, it won't work. The second argument is the file to save the config to. If you register the config in the `FMLPreInitializationEvent`, you can use `event.getSuggestedConfigurationFile()` to get the default config file location. the file will be created if it doesn't already exist.  
 The third argument is the config object. This is the only object that can contain the annotations. The registery method will also return the newly made config object.
 
 ## Annotations
-Every field in the config object that shold be saved to the config has to annotation with `@ConfigEntry`. All the values in the annotation are optional.
+Every field in the config object that should be saved to the config has to annotation with `@ConfigEntry`. All the values in the annotation are optional.
 
 | Name             | Type    | Description |
 |-----------------:|:--------|:------------|
