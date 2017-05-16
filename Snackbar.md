@@ -21,5 +21,5 @@ You can show snackbar instances multiple times. You can achieve this by calling:
 ```java
 SnackbarHandler.INSTANCE.showSnackbar()
 ```
-the method only has one argument, the snackbar instance. If tere's already a snackbar shown, this snackbar will be added to the queue and displayed once the current snackbar closes.
+the method only has one argument, the snackbar instance. If there's already a snackbar shown, this snackbar will be added to the queue and displayed once the current snackbar closes.
 If the server calls this method, all clients will see the snackbar.
