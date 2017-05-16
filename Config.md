@@ -1,6 +1,8 @@
 # Config
 LLibrary makes making a config very easy. It does all the loading and saving for you, the only thing you have to do is some annotation magic!
 
+_This has been deprecated in favor of Forge's config system._
+
 ## Registering
 To register the config, you have to call the following method:
 ```java
