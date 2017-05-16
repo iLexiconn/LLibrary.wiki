@@ -1,4 +1,6 @@
 # Update checker
+_This has been deprecated in favor of Forge's update checker system._
+
 ## JSON
 The JSON format of the update checker is fairly simple. The JSON file has the following properties:
 
